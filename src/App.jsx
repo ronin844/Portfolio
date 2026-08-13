@@ -4,7 +4,7 @@ import {
   LuGithub, LuLinkedin, LuCode, LuChefHat, LuTerminal,
   LuExternalLink, LuYoutube
 } from 'react-icons/lu'
-import portrait from './assets/images/new_image.png'
+import portrait from './assets/images/IMAGE_3.png'
 import jsLanding from './assets/images/jeevan-setu/landing.png'
 import jsPatient from './assets/images/jeevan-setu/patient.png'
 import jsDoctor from './assets/images/jeevan-setu/doctor.png'
@@ -437,7 +437,7 @@ export default function App() {
         {/* HOME */}
         {route === 'home' && (
           <section data-wrap="" style={{ paddingTop: 'clamp(24px,4vh,56px)', paddingBottom: 'clamp(24px,4vh,48px)', minHeight: 'calc(100svh - 73px)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', overflow: 'hidden' }}>
-            <h1 data-lines="" data-heroname="" style={{ margin: 0, fontSize: 'clamp(30px,9.1vw,152px)', lineHeight: .9, letterSpacing: '-0.045em', textTransform: 'uppercase', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0.22em 0.3em', whiteSpace: 'normal' }}>
+            <h1 data-lines="" data-heroname="" style={{ margin: 0, fontSize: 'clamp(30px,9.1vw,152px)', lineHeight: .9, letterSpacing: '-0.045em', textTransform: 'uppercase', display: 'flex', flexWrap: 'nowrap', justifyContent: 'center', gap: '0.3em', whiteSpace: 'nowrap' }}>
               <span style={{ display: 'block', overflow: 'hidden' }}><span style={{ fontFamily: "'Poppins','Schibsted Grotesk',sans-serif", fontWeight: 700, color: 'transparent', WebkitTextStroke: '2px #000', letterSpacing: '0.05em' }}>Prasoon</span></span>
               <span style={{ display: 'block', overflow: 'hidden' }}><span style={{ fontFamily: "'Poppins','Schibsted Grotesk',sans-serif", fontWeight: 700, letterSpacing: '0.05em' }}>Singh</span></span>
             </h1>
