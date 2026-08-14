@@ -67,7 +67,7 @@ const EXPERIENCE = [
 
 const PROJECTS_BASE = [
   {
-    title: 'Jeevan Setu', category: 'Healthcare platform', year: '2025', role: 'Full-stack engineer', duration: '10 weeks',
+    title: 'Jeevan Setu', category: 'Healthcare platform', year: '2025', role: 'Full-stack · team (SIH)', duration: '10 weeks',
     live: 'https://jeevansetu-sih2025.vercel.app/en', github: 'https://github.com/Harsh-Kumar14/SIH-main_frontend',
     hero: jsLanding, gallery: [{ src: jsPatient }, { src: jsDoctor }, { src: jsPharmacy }],
     desc: 'A patient-to-provider platform with AI symptom analysis, real-time consultations, digital prescriptions and appointment scheduling — no paperwork detour.',
@@ -95,7 +95,7 @@ const PROJECTS_BASE = [
     ]
   },
   {
-    title: 'SketchSpace', category: 'Real-time collaboration', year: '2026', role: 'Full-stack engineer', duration: '5 weeks',
+    title: 'SketchSpace', category: 'Real-time collaboration', year: '2026', role: 'Full-stack engineer', duration: '6–7 weeks',
     live: '#', github: 'https://github.com/ronin844/SketchSpace',
     hero: sketchLobby, gallery: [{ src: sketchRoom }],
     desc: 'A collaborative whiteboard where multiple users draw, chat and edit simultaneously across multi-page canvases, with state that survives a dropped connection.',
@@ -109,7 +109,7 @@ const PROJECTS_BASE = [
     ]
   },
   {
-    title: 'Market Data Feed Handler', category: 'Systems / C++', year: '2025', role: 'Systems engineer', duration: '4 weeks',
+    title: 'Market Data Feed Handler', category: 'Systems / C++', year: '2025', role: 'Systems engineer', duration: '5 weeks',
     live: '#', github: 'https://github.com/ronin844/Market_Data_Feed_Handler', demo: 'https://youtu.be/BgulRV9hDXU',
     hero: mdCode, gallery: [{ src: mdDemo }],
     desc: 'A real-time UDP market-data receiver with a producer-consumer pipeline and live order-book reconstruction at sub-millisecond latency.',
@@ -142,7 +142,7 @@ const SKILL_GROUPS = [
 
 const SERVICES = [
   { num: '01', title: 'Full-stack development', desc: 'Product surfaces and the services behind them, built to be handed over rather than admired.', tech: 'React · Next.js · Node · Express · MongoDB' },
-  { num: '02', title: 'AI / machine learning', desc: 'Retrieval pipelines and LLM applications that behave predictably on real, messy data.', tech: 'RAG · Embeddings · LangChain · Gemini · Pinecone' },
+  { num: '02', title: 'AI engineering', desc: 'Retrieval-augmented agents and LLM applications that behave predictably on real, messy data.', tech: 'RAG · Embeddings · LangChain · Gemini · Pinecone' },
   { num: '03', title: 'Backend engineering', desc: 'APIs, auth, data modelling and the unglamorous work that decides whether a system stays up.', tech: 'FastAPI · REST · JWT · MongoDB' },
   { num: '04', title: 'Systems & problem solving', desc: 'Low-level, latency-sensitive code and the algorithmic instinct sharpened by 1000+ problems.', tech: 'C++ · Multithreading · Sockets · DSA' }
 ]
@@ -420,7 +420,7 @@ export default function App() {
       <header style={{ position: 'sticky', top: 0, zIndex: 50, background: 'rgba(244,246,244,.82)', backdropFilter: 'blur(14px)', borderBottom: '1px solid rgba(0,0,0,.09)' }}>
         <div data-wrap="" style={{ position: 'relative', display: 'flex', alignItems: 'center', gap: 24, paddingTop: 16, paddingBottom: 16 }}>
           <span data-avail="" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '7px 14px', border: '1px solid rgba(0,0,0,.09)', borderRadius: 112, background: '#fff', font: "400 13px/1 'Schibsted Grotesk',sans-serif", whiteSpace: 'nowrap' }}>
-            <span style={{ width: 7, height: 7, borderRadius: 9999, background: '#2f8f4e', boxShadow: '0 0 0 3px rgba(47,143,78,.18)' }} />Available for new projects
+            <span style={{ width: 7, height: 7, borderRadius: 9999, background: '#2f8f4e', boxShadow: '0 0 0 3px rgba(47,143,78,.18)' }} />Open to SDE / SWE roles & internships
           </span>
           <nav data-links="" data-open={menuOpen ? '1' : '0'}>
             {PAGES.map(([key, label]) => (
@@ -462,7 +462,7 @@ export default function App() {
           <section data-wrap="" style={{ paddingTop: 72, paddingBottom: 112 }}>
             <h1 data-lines="" style={H1}><span style={{ display: 'block', overflow: 'hidden' }}><span>/About me</span></span></h1>
             <div data-two="">
-              <p data-reveal="" style={{ margin: 0, fontSize: 'clamp(22px,2.6vw,34px)', lineHeight: 1.24, letterSpacing: '-0.02em', fontWeight: 500 }}>B.Tech in Mathematics &amp; Computing at RGIPT. I work on <em style={{ fontStyle: 'normal', color: '#ff6100' }}>backend systems and applied ML</em> — and I care most about the part where a system holds under real load.</p>
+              <p data-reveal="" style={{ margin: 0, fontSize: 'clamp(22px,2.6vw,34px)', lineHeight: 1.24, letterSpacing: '-0.02em', fontWeight: 500 }}>B.Tech in Mathematics &amp; Computing at RGIPT. I work on <em style={{ fontStyle: 'normal', color: '#ff6100' }}>backend systems and AI-powered applications</em> — and I care most about the part where a system holds under real load.</p>
               <div data-reveal="">
                 <p style={{ margin: '0 0 20px', font: "400 17px/1.6 'Schibsted Grotesk',sans-serif", color: '#3a3c3a' }}>Most of my time goes to three things: designing services that stay predictable as they grow, building retrieval and real-time pipelines that survive messy data, and competitive programming — around a thousand problems in, which is where the instinct for edge cases comes from.</p>
                 <p style={{ margin: 0, font: "400 17px/1.6 'Schibsted Grotesk',sans-serif", color: '#3a3c3a' }}>I prefer product-oriented engineering: shipping the smallest correct thing, measuring it, then making it faster.</p>
@@ -633,12 +633,12 @@ export default function App() {
             <div aria-hidden="true" style={{ position: 'absolute', inset: '-10%', background: 'radial-gradient(46% 44% at 50% 26%,rgba(0,0,0,.06),transparent 70%),radial-gradient(40% 36% at 20% 82%,rgba(0,0,0,.05),transparent 72%)', animation: 'drift 56s ease-in-out infinite', pointerEvents: 'none' }} />
             <div data-wrap="" style={{ position: 'relative', paddingTop: 96, paddingBottom: 120 }}>
               <div style={{ textAlign: 'center' }}>
-                <span data-reveal="" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '7px 14px', border: '1px solid rgba(0,0,0,.09)', borderRadius: 112, background: '#fff', font: "400 13px/1 'Schibsted Grotesk',sans-serif", whiteSpace: 'nowrap' }}><span style={{ width: 7, height: 7, borderRadius: 9999, background: '#2f8f4e', boxShadow: '0 0 0 3px rgba(47,143,78,.18)' }} />Available for new projects</span>
+                <span data-reveal="" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '7px 14px', border: '1px solid rgba(0,0,0,.09)', borderRadius: 112, background: '#fff', font: "400 13px/1 'Schibsted Grotesk',sans-serif", whiteSpace: 'nowrap' }}><span style={{ width: 7, height: 7, borderRadius: 9999, background: '#2f8f4e', boxShadow: '0 0 0 3px rgba(47,143,78,.18)' }} />Open to SDE / SWE roles & internships</span>
                 <h1 data-lines="" style={{ margin: '28px 0 0', fontSize: 'clamp(36px,8.4vw,124px)', lineHeight: .9, letterSpacing: '-0.05em', fontWeight: 700, textTransform: 'uppercase' }}>
-                  <span style={{ display: 'block', overflow: 'hidden' }}><span>Have a project</span></span>
-                  <span style={{ display: 'block', overflow: 'hidden' }}><span>In mind?</span></span>
+                  <span style={{ display: 'block', overflow: 'hidden' }}><span>Let's work</span></span>
+                  <span style={{ display: 'block', overflow: 'hidden' }}><span>together</span></span>
                 </h1>
-                <p data-reveal="" style={{ margin: '24px auto 0', maxWidth: '44ch', font: "400 18px/1.6 'Schibsted Grotesk',sans-serif", color: '#3a3c3a' }}>Let's build something meaningful together.</p>
+                <p data-reveal="" style={{ margin: '24px auto 0', maxWidth: '44ch', font: "400 18px/1.6 'Schibsted Grotesk',sans-serif", color: '#3a3c3a' }}>Actively looking for SDE / SWE internships and full-time roles. Recruiters, teammates, or juniors with a question — my inbox is open.</p>
               </div>
               <div data-two="" style={{ marginTop: 72, alignItems: 'start' }}>
                 <form data-reveal="" onSubmit={handleContactSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
