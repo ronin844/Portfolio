@@ -422,12 +422,13 @@ export default function App() {
           <span data-avail="" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '7px 14px', border: '1px solid rgba(0,0,0,.09)', borderRadius: 112, background: '#fff', font: "400 13px/1 'Schibsted Grotesk',sans-serif", whiteSpace: 'nowrap' }}>
             <span style={{ width: 7, height: 7, borderRadius: 9999, background: '#2f8f4e', boxShadow: '0 0 0 3px rgba(47,143,78,.18)' }} />Open to SDE / SWE roles & internships
           </span>
+          <button data-wordmark="" onClick={goHome} style={{ background: 'none', border: 'none', padding: 0, cursor: 'pointer', font: "700 18px/1 'Schibsted Grotesk',sans-serif", letterSpacing: '-0.02em', textTransform: 'uppercase', color: '#000' }}>Prasoon Singh</button>
           <nav data-links="" data-open={menuOpen ? '1' : '0'}>
             {PAGES.map(([key, label]) => (
               <button key={key} data-navlink="" data-on={(route === key || (key === 'projects' && isProjectsActive(route))) ? '1' : '0'} onClick={() => go(key, index, label)}>{label}</button>
             ))}
           </nav>
-          <Button variant="dark" size="sm" onClick={goContact} style={{ minHeight: 40 }}>Let's Talk</Button>
+          <Button variant="dark" size="sm" onClick={goContact} data-cta="" style={{ minHeight: 40 }}>Let's Talk</Button>
           <button data-burger="" onClick={() => setMenuOpen(o => !o)} aria-label="Menu" style={{ width: 40, height: 40, alignItems: 'center', justifyContent: 'center', borderRadius: 9999, border: '1px solid rgba(0,0,0,.09)', background: '#fff', cursor: 'pointer' }}><LuMenu size={18} /></button>
         </div>
       </header>
@@ -436,7 +437,7 @@ export default function App() {
 
         {/* HOME */}
         {route === 'home' && (
-          <section data-wrap="" style={{ paddingTop: 'clamp(24px,4vh,56px)', paddingBottom: 'clamp(24px,4vh,48px)', minHeight: 'calc(100svh - 73px)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', overflow: 'hidden' }}>
+          <section data-wrap="" data-hero="" style={{ paddingTop: 'clamp(24px,4vh,56px)', paddingBottom: 'clamp(24px,4vh,48px)', minHeight: 'calc(100svh - 73px)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', overflow: 'hidden' }}>
             <h1 data-lines="" data-heroname="" style={{ margin: 0, fontSize: 'clamp(30px,9.1vw,152px)', lineHeight: .9, letterSpacing: '-0.045em', textTransform: 'uppercase', display: 'flex', flexWrap: 'nowrap', justifyContent: 'center', gap: '0.3em', whiteSpace: 'nowrap' }}>
               <span style={{ display: 'block', overflow: 'hidden' }}><span style={{ fontFamily: "'Poppins','Schibsted Grotesk',sans-serif", fontWeight: 700, color: 'transparent', WebkitTextStroke: '2px #000', letterSpacing: '0.05em' }}>Prasoon</span></span>
               <span style={{ display: 'block', overflow: 'hidden' }}><span style={{ fontFamily: "'Poppins','Schibsted Grotesk',sans-serif", fontWeight: 700, letterSpacing: '0.05em' }}>Singh</span></span>

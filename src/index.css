@@ -82,6 +82,7 @@ a:hover { color: #ff6100; }
 
 [data-links] { display: flex; gap: 30px; align-items: center; justify-content: center; flex: 1; }
 [data-burger] { display: none; }
+[data-wordmark] { display: none; }
 [data-navlink] {
   text-decoration: none; color: #8d8d8d;
   font: 400 14px/1 "Schibsted Grotesk", sans-serif;
@@ -136,21 +137,27 @@ a:hover { color: #ff6100; }
   [data-detailmeta] { grid-template-columns: 1fr 1fr; }
   [data-herofoot] { grid-template-columns: 1fr; justify-items: stretch; }
   [data-herofoot] > [data-portrait] {
-    order: 3; width: 100%; max-width: 340px; justify-self: center;
-    height: auto; aspect-ratio: 4/5; align-self: auto; margin: 8px auto -48px;
+    order: 1; width: 100%; max-width: 320px; justify-self: center;
+    height: auto; aspect-ratio: 4/5; align-self: auto; margin: 0 auto;
   }
-  [data-herofoot] > [data-socials] { order: 2; justify-self: start; flex-direction: row; flex-wrap: wrap; align-items: center; }
+  [data-herofoot] > [data-copy] { order: 2; }
+  [data-herofoot] > [data-socials] { order: 3; justify-self: start; flex-direction: row !important; flex-wrap: wrap; align-items: center !important; }
+  /* mobile/tablet hero: let it pack from the top at natural height instead of a clipped full-screen column */
+  [data-hero] { overflow: visible !important; justify-content: flex-start !important; min-height: 0 !important; padding-bottom: 48px !important; }
+  [data-herofoot] { flex: none !important; margin-top: 20px !important; gap: 20px !important; }
 }
 @media (max-width: 820px) {
   [data-links] { display: none; }
-  [data-burger] { display: inline-flex; }
+  [data-burger] { display: inline-flex; margin-left: auto; }
+  [data-wordmark] { display: inline-flex !important; }
+  [data-cta] { display: none !important; }
   [data-links][data-open="1"] {
     display: flex; position: absolute; top: 100%; left: 0; right: 0;
     flex-direction: column; align-items: flex-start; gap: 6px;
     background: #f4f6f4; border-bottom: 1px solid rgba(0,0,0,.09); padding: 20px 32px;
   }
   [data-wrap] { padding: 0 20px; }
-  [data-avail] { display: none; }
+  [data-avail] { display: none !important; }
   [data-editrow] { grid-template-columns: 1fr; gap: 12px; }
   [data-row] { grid-template-columns: 1fr !important; gap: 10px !important; }
   [data-gal] { grid-template-columns: 1fr; }
